@@ -6,7 +6,7 @@
 | [install.md](./install.md) | `keel install` 把 skill 与 CLI 挂到 `--home`；不写 `.agents/skills/` | 安装后 library + bin 可用 |
 | [ticket.md](./ticket.md) | install 后能 `find keel-ticket`；工作分支只许 `feat/*` / `bugfix/*` | #4 S1–S4 |
 | [start.md](./start.md) | install 后能 `find keel-start`；进仓只读、说清才删残留 | #6 S1–S4 |
-| [review.md](./review.md) | install 后能 `find keel-review`；优先团队审查角色并保留模型、独立性与人工门禁；交接原始依据并说明核实边界 | #7 S1–S3；#10 S1–S3；#41 S1–S3；#49 S1–S2；#48 S1–S2 |
+| [review.md](./review.md) | install 后能 `find keel-review`；优先团队审查角色并保留模型、独立性与人工门禁；交接原始依据并说明核实边界 | #7 S1–S3；#10 S1–S3；#41 S1–S3；#49 S1–S2；#48 S1–S2；#68 S2 |
 | [doctor.md](./doctor.md) | `keel doctor` 只读报告 keel 挂载与占用，无外部审查工具也可用 | 缺失或占用时退出码 1；#49 S3 |
 | [uninstall.md](./uninstall.md) | `keel uninstall` 只拆 keel 自己挂上的链接或副本 | 外人不删；`--keep-bin` 留 CLI |
 | [sync.md](./sync.md) | 仓库里有 `keel-sync`；install/doctor 能列出；Grok Bot 按该文件更新账号级 skill | #16 S1–S3 |
@@ -18,7 +18,7 @@
 | [release-ci-handoff.md](./release-ci-handoff.md) | 从原 PR 接手必需 CI 的失败、缺证或进行中状态 | #64 S1–S2 |
 | [release-health.md](./release-health.md) | 发布后即时健康判定与本次 release 的结束边界 | #22 S1–S3 |
 
-| [design-contracts.md](./design-contracts.md) | 两层设计、逐项验收、迁移与已安装合同引用 | #24 S1–S3 |
+| [design-contracts.md](./design-contracts.md) | 两层设计、逐项验收、迁移与已安装合同引用 | #24 S1–S3；#68 S1 |
 | [product-ontology.md](./product-ontology.md) | 按语义变化走查产品对象、关系、行动与风险 | #62 S1–S2 |
 | [design-clarification.md](./design-clarification.md) | 按需分轮澄清产品取舍、保留回答、修订关联验收；明确契约小修复直接复用 | #35 S1–S4 |
 | [domain-analysis-retro.md](./domain-analysis-retro.md) | 核对领域事实、在草稿中检查反例、用代码证据复盘 | #66 S1–S3 |

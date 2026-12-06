@@ -66,3 +66,7 @@ Launch 前先 `mkdir "$KEEL_VERIFY_HOME/.grok"`，以便 scratch 挂上 `reviewe
 5. S2.A2 / 入口 3：核对完整 diff 和既有回归，确认没有改动模型、人审、三态、来源、三轮规则或复制 code-review checklist，没有新增 CLI/schema/校验器/门禁；正式独立审查另行核对。
 
 原始输入、agent 输出、候选 SHA、时间和入口存入本票证据目录。上述情境不能以硬编码输出替代；缺条件记 blocked，未执行记 not_run。
+
+## #68 S2
+
+在隔离安装中让实际 agent 读取 keel-review 及其引用的 L2 合同，审阅有依据和缺乏依据的两份合成候选。核对具体影响、既有分级和结果字段，保留原始输入及输出。合成结果用于验收，本票固定候选的独立审查另行交接。见 [#68 L1.8](../../../../docs/design/68-architecture-boundaries/product.md#8-验收与效果验证)。

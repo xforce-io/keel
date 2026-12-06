@@ -12,3 +12,7 @@
 ## 证据与判定
 
 在 `.agents/verify-runs/24/` 保存原始命令、退出码、安装与 doctor 输出、各项摘录、候选 SHA。逐项记录 S1.A1/S2.A1/S3.A1，未读或引用缺失不能记 pass。运行合同测试作为辅助证据；不能仅凭测试替代安装入口检查。
+
+## #68 S1
+
+按 Launch 在隔离环境安装并通过 doctor。由实际 agent 读取已安装的 keel-design 及其 L2 合同。用两个合成情境验证复用现有 Runtime 和有依据的进程拆分，记录决策、引用及原始结果。预期见 [#68 L1.8](../../../../docs/design/68-architecture-boundaries/product.md#8-验收与效果验证)。
