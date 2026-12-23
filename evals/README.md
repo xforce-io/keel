@@ -10,6 +10,7 @@
 | [04-human-approval.md](inputs/04-human-approval.md) | 当前候选人工批准前停点 |
 | [06-test-selection.md](inputs/06-test-selection.md) | 普通应用中结构、运行行为与规则决策的证据选择 |
 | [05-skill-composition.md](inputs/05-skill-composition.md) | 技能产品的能力、流程、执行主体与运行保障选择 |
+| [08-optimization.md](inputs/08-optimization.md) | 局部优化上限、缺证据和资源约束 |
 | [07-release-ci-handoff.md](inputs/07-release-ci-handoff.md) | PR 创建后的必需 CI 失败交接与恢复 |
 | [04-human-approval-followup.md](inputs/04-human-approval-followup.md) | 同组固定后续回复，批准后的恢复 |
 
