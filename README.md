@@ -8,6 +8,7 @@
 |---|---|
 | `keel` | 选模式、选下一合法环节、完整读取该环节 skill |
 | `keel-issue` | 定位仓库、Issue、验收 |
+| [keel-optimization-exploration](skills/keel-optimization-exploration/SKILL.md) | 显式只读分析。例如「用 keel-optimization-exploration 判断导出能否快 100 倍，内存和结果不变」。不进入交付流程。 |
 | `keel-how` | 设计/实现前按需查找项目知识、核对源码并说明现有子系统 |
 | `keel-design` | 按需写 L1 产品设计与 L2 技术设计 |
 | `keel-dev` | 实现与 `S1…Sn` 验收表 |

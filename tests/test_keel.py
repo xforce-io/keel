@@ -15,6 +15,7 @@ STAGE_SKILLS = (
     "cat-mode",
     "keel",
     "keel-issue",
+    "keel-optimization-exploration",
     "keel-how",
     "keel-design",
     "keel-dev",
